@@ -57,7 +57,7 @@ A spec declares the `layers` it touches (`canvas`, `bridge`, `ui`, `config`, `ex
 The full architecture documentation is free and open to everyone: [uno.ylb.lt/docs](https://uno.ylb.lt/docs). Guidance tailored to your own plugin — monitoring, analytics, licensing — is the part you unlock: [see what it takes](https://uno.ylb.lt/start).
 
 ### Beta test
-- Go to the `Actions` sections and access the `Build and Download UI Color Palette` tab
+- Go to the `Actions` sections and access the `Build and Download UI {{ pluginName }}` tab
 - Click `Run workflow`, then select a branch and confirm
 - Wait a minute, and once finished, download the artifact (which is a ZIP file containing the plugin)
 - You can use a third-party tool to create a local server from the unzipped artifact, such as MAMP, WAMP, LAMP, etc
